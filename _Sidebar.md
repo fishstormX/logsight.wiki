@@ -3,6 +3,12 @@
 * [Logsight](logsight)
 
 
+## 项目部署
+
+* [快速开始](quick_start)
+* [项目配置](config)
+
+
 ## 模块介绍
 
 * [Dashboard面板](dashboard)
@@ -13,11 +19,4 @@
 * [Expand扩展](expand)
 
 
-## 项目部署
-
-* [快速开始](quick_start)
-* [项目配置](config)
-
 ## ----
-
-
