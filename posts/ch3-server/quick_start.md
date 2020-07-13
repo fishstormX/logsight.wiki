@@ -2,11 +2,13 @@
 
 ### 1.获取项目
 
-您可以从master分支获取最新版本的代码，在项目根目录中执行 
+您可以从master分支获取最新版本的代码，在项目根目录中执行
 
 `mvn install`
 
-也可以直接从https://github.com/fishstormX/logsight/releases 获取最新的稳定版压缩包logsight.tar.gz,它同时包含了启动脚本和配置文件,解压后运行脚本即可使用
+也可以直接从https://github.com/fishstormX/logsight/releases 获取最新的稳定版压缩包logsight.tar.gz,它同时包含了启动脚本和配置文件,解压后运行脚本即可使用,例如通过执行：
+`wget https://github.com/fishstormX/logsight/releases/download/1.1.0-RELEASE/logsight.tar.gz`
+即可跳过步骤2
 
 ### 2.数据和配置的准备
 
