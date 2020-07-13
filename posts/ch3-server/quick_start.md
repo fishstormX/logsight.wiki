@@ -29,7 +29,7 @@ datasource:
 
 可通过项目目录下的logsight.sh启动和关闭、重启项目，启动用户应拥有相关日志目录的权限
 
-`./logsight [options] [stop|start|restart|status]`
+`./logsight [options] <stop|start|restart|status>`
 
 参数：  
 -f <filename> 为项目指定一个yml配置文件
